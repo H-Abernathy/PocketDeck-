@@ -4,14 +4,14 @@ An Android player for the music apps you already use. It picks up what’s playi
 
 ## Features
 
-- Glass-style player with themes, visualisers and cover gestures
+- Customisable player with themes, visualisers and cover gestures
 - Lock screen player and synced lyrics
 - Listening stats: artists, songs, habits and months
 - Playlists and a mix queue, including playlists that span apps
 - Sleep timer with generated sounds
 - Mutes ads and can carry on in a second music app
 - Per-headphone volume, app and autoplay settings
-- Dolby / DSEE shortcuts
+- Dolby / Headphones app shortcuts
 
 The glass refraction needs Android 13 or newer. Some features depend on what your music app exposes.
 
