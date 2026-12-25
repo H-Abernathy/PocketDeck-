@@ -1,0 +1,3 @@
+<resources>
+  <string name="a11y_description">PocketDeck uses this to draw the lock screen player. It reads another app’s screen only for a moment after you tap Dolby or Amazon quality, and only in the app that button controls.</string>
+</resources>

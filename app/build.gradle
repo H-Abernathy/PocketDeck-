@@ -1,0 +1,26 @@
+plugins { id 'com.android.application'; id 'org.jetbrains.kotlin.android' }
+android {
+  namespace 'com.pocketdeck'
+  compileSdk 35
+  defaultConfig { applicationId 'com.pocketdeck'; minSdk 29; targetSdk 33; versionCode 13; versionName '13.0' }
+  flavorDimensions 'sdk'
+  productFlavors {
+    modern { dimension 'sdk' }
+    android9 { dimension 'sdk'; minSdk 28; versionNameSuffix '-android9' }
+  }
+  signingConfigs {
+    debug {
+      def pass = System.getenv('KEYSTORE_PASSWORD')
+      if (pass && file('release.keystore').exists()) {
+        storeFile file('release.keystore')
+        storeType 'pkcs12'
+        storePassword pass
+        keyAlias 'deck'
+        keyPassword pass
+      }
+    }
+  }
+  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+  kotlinOptions { jvmTarget = '17' }
+}
+dependencies { implementation 'androidx.media:media:1.7.0' }

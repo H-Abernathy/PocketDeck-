@@ -1,0 +1,27 @@
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:drawable="@drawable/ic_logo_parts">
+  <target android:name="bar1">
+    <aapt:attr name="android:animation">
+      <objectAnimator android:duration="620" android:startOffset="0" android:interpolator="@android:interpolator/overshoot" android:propertyName="scaleY" android:valueFrom="0.05" android:valueTo="1" android:valueType="floatType"/>
+    </aapt:attr>
+  </target>
+  <target android:name="bar2">
+    <aapt:attr name="android:animation">
+      <objectAnimator android:duration="620" android:startOffset="90" android:interpolator="@android:interpolator/overshoot" android:propertyName="scaleY" android:valueFrom="0.05" android:valueTo="1" android:valueType="floatType"/>
+    </aapt:attr>
+  </target>
+  <target android:name="bar3">
+    <aapt:attr name="android:animation">
+      <objectAnimator android:duration="620" android:startOffset="180" android:interpolator="@android:interpolator/overshoot" android:propertyName="scaleY" android:valueFrom="0.05" android:valueTo="1" android:valueType="floatType"/>
+    </aapt:attr>
+  </target>
+  <target android:name="bar4">
+    <aapt:attr name="android:animation">
+      <objectAnimator android:duration="620" android:startOffset="270" android:interpolator="@android:interpolator/overshoot" android:propertyName="scaleY" android:valueFrom="0.05" android:valueTo="1" android:valueType="floatType"/>
+    </aapt:attr>
+  </target>
+  <target android:name="bar5">
+    <aapt:attr name="android:animation">
+      <objectAnimator android:duration="620" android:startOffset="360" android:interpolator="@android:interpolator/overshoot" android:propertyName="scaleY" android:valueFrom="0.05" android:valueTo="1" android:valueType="floatType"/>
+    </aapt:attr>
+  </target>
+</animated-vector>
